@@ -1,28 +1,79 @@
 # 👋 Hi, I'm Zainab Ashfaq
 
 ## About Me
-I am an IT graduate with a Certified Ethical Hacker (CEH) certification and a strong interest in Cybersecurity, Networking, and Linux. I enjoy learning new technologies and building hands-on projects to improve my practical skills.
 
-## Skills
-- Network Security
-- Linux
-- Nmap
-- Wireshark
-- Vulnerability Assessment
-- OSINT
-- Basic Penetration Testing
+I am an IT graduate with a Certified Ethical Hacker (CEH) certification and a strong interest in Cybersecurity, Networking, and Linux. I enjoy learning through practical labs and continuously work on improving my technical skills by building hands-on projects.
 
-## Certifications
+---
+
+## 🎓 Education
+
+- ADP in Information Technology
+  - Riphah International University
+  - Lahore, Pakistan
+
+---
+
+## 📜 Certifications
+
 - Certified Ethical Hacker (CEH)
 - Computer Foundation
 
-## Currently Learning
-- Git & GitHub
-- Advanced Linux
-- Practical Cybersecurity Labs
+---
 
-## Career Goal
-To start my career in IT Support or Cybersecurity and continuously develop my technical skills through practical experience.
+## 🛠️ Technical Skills
+
+### Cybersecurity
+- Information Gathering (OSINT & Footprinting)
+- Scanning & Enumeration (Nmap)
+- Vulnerability Assessment (OpenVAS & Nessus)
+- Wireless Security Testing
+- DoS/DDoS Simulation
+- Exploitation Basics
+
+### Network Security
+- TCP/IP & OSI Model
+- Wireshark Packet Analysis
+- Sniffing
+- Man-in-the-Middle (MITM)
+- IDS/NIDS Concepts
+
+### System Security
+- Password Cracking Concepts
+- Malware Analysis Basics
+
+### IT Skills
+- MS Word
+- MS Excel
+- PowerPoint
+- Canva
+- Front-End Basics
 
 ---
-*This portfolio will be regularly updated with my projects, labs, and learning progress.*
+
+## 📂 Projects
+
+Projects will be added as I continue my cybersecurity learning journey.
+
+- 🔄 Nmap Network Scanning *(Coming Soon)*
+- 🔄 Wireshark Packet Analysis *(Coming Soon)*
+- 🔄 Vulnerability Assessment *(Coming Soon)*
+- 🔄 Linux Security Labs *(Coming Soon)*
+- 🔄 OSINT Investigation *(Coming Soon)*
+
+---
+
+## 🎯 Career Objective
+
+I am looking for an opportunity in IT Support or Cybersecurity where I can apply my technical knowledge, strengthen my practical skills, and continue learning in a professional environment.
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: *(https://www.linkedin.com/in/zainab-ashfaq1/)*
+- GitHub: (https://github.com/Zainab-Sec)
+
+---
+
+⭐ Thank you for visiting my portfolio. New projects and labs will be added regularly.
